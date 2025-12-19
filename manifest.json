@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "KURDTube Pro AI",
+  "version": "1.4",
+  "description": "Premium YouTube Kurdish (sorany) Translator by Saman Hamza leader (iTitans.team).",
+  "permissions": ["storage", "declarativeNetRequest", "scripting", "tabs"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "LOGO.png"
+  },
+  "icons": {
+    "16": "LOGO.png",
+    "48": "LOGO.png",
+    "128": "LOGO.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
